@@ -337,7 +337,7 @@
             if (studentData.hasOwnProperty(roll)) {
                 const name = studentData[roll];
                 openInvitationTab(name);
-                formMessage.textContent = "✅ Invitation opened in a new tab!";
+                
                 formMessage.className = "message success";
                 rollInput.value = "";
             } else {
@@ -347,4 +347,5 @@
         });
     </script>
 </body>
+
 </html>
